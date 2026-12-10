@@ -15,7 +15,7 @@
   "days": {
     "2026-10-10": {
       "commits": 1,
-      "commitsOthers": 0,
+      "commitsOthers": 1,
       "prs": 2,
       "issues": 0,
       "releases": 0

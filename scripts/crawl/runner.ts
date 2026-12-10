@@ -6,7 +6,6 @@ import {
   mergeRepoDays,
   normalizeRepoMetadata,
   shiftUtcDay,
-  toUtcDay,
 } from "./aggregate.ts";
 import {
   readCrawlStatus,
@@ -99,8 +98,8 @@ export async function runCrawl(
       continue;
     }
 
-    let windowStartDay: string;
-    let commitsSince: string;
+    let windowStartDay: string | undefined;
+    let commitsSince: string | undefined;
     let issuesSince: string | undefined;
 
     if (options.mode === "incremental" && existing !== null) {
@@ -109,12 +108,12 @@ export async function runCrawl(
         ? shiftUtcDay(lastDay, -1)
         : backfilledSet.has(repo.full_name)
           ? shiftUtcDay(todayUtc, -1)
-          : toUtcDay(repo.created_at);
-      commitsSince = `${windowStartDay}T00:00:00Z`;
-      issuesSince = `${windowStartDay}T00:00:00Z`;
+          : undefined;
+      commitsSince = windowStartDay ? `${windowStartDay}T00:00:00Z` : undefined;
+      issuesSince = commitsSince;
     } else {
-      windowStartDay = toUtcDay(repo.created_at);
-      commitsSince = repo.created_at;
+      windowStartDay = undefined;
+      commitsSince = undefined;
       issuesSince = undefined;
     }
 

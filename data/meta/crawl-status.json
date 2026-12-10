@@ -1,6 +1,6 @@
 {
   "lastRunDate": "2026-12-10",
-  "mode": "backfill",
+  "mode": "incremental",
   "totalRepos": 390,
   "backfilledRepos": [
     "AkaraChen/1code-free",

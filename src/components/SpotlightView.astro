@@ -1,0 +1,80 @@
+---
+import type { RepoDataFile } from "../../scripts/crawl/types.ts";
+import type { SpotlightResult } from "../../scripts/spotlight/types.ts";
+import { CYCLE_DAYS, EPOCH } from "../lib/data.ts";
+import {
+  addDays,
+  formatAbsoluteUtc,
+  formatRelativeTime,
+} from "../lib/format.ts";
+import { dayUrl, repoUrl, withBase } from "../lib/url.ts";
+
+interface Props {
+  result: SpotlightResult;
+  repos: RepoDataFile[];
+  today: string;
+  isHome?: boolean;
+}
+
+const { result, repos, today, isHome = false } = Astro.props;
+const prevDate = result.date > EPOCH ? addDays(result.date, -1) : null;
+const nextDate = result.date < today ? addDays(result.date, 1) : null;
+const nextHref = nextDate ? (nextDate === today ? withBase("") : dayUrl(nextDate)) : null;
+---
+
+<section>
+  <h1>{isHome ? "Today's spotlight" : `Spotlight · ${result.date}`}</h1>
+  <p class="spotlight-meta">
+    Cycle {result.cycleIndex} · Day {result.dayInCycle + 1} of {CYCLE_DAYS} · {result.date}
+  </p>
+
+  {
+    repos.length === 0 ? (
+      <p class="secondary">
+        {isHome ? "No repositories in today's slice." : "No repositories in this day's slice."}
+      </p>
+    ) : (
+      <ul class="repo-list">
+        {repos.map(({ repo }) => (
+          <li class="repo-item">
+            <div class="repo-item-top">
+              <a class="repo-name" href={repoUrl(repo.full_name)}>
+                {repo.name}
+              </a>
+              <div class="repo-stats">
+                {repo.language && <span>{repo.language}</span>}
+                {repo.pushed_at && (
+                  <time
+                    datetime={repo.pushed_at}
+                    title={formatAbsoluteUtc(repo.pushed_at)}
+                  >
+                    {formatRelativeTime(repo.pushed_at, today)}
+                  </time>
+                )}
+                <span>★ {repo.stargazers_count}</span>
+              </div>
+            </div>
+            {repo.description && <p class="repo-desc">{repo.description}</p>}
+          </li>
+        ))}
+      </ul>
+    )
+  }
+
+  <nav class="day-nav" aria-label="Day navigation">
+    {
+      prevDate ? (
+        <a href={dayUrl(prevDate)}>← previous</a>
+      ) : (
+        <span class="day-nav-disabled">← previous</span>
+      )
+    }
+    {
+      nextHref ? (
+        <a href={nextHref}>next →</a>
+      ) : (
+        <span class="day-nav-disabled">next →</span>
+      )
+    }
+  </nav>
+</section>

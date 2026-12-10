@@ -1,0 +1,138 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { getTodayUtc, loadAllRepos } from "../../lib/data.ts";
+import {
+  formatAbsoluteUtc,
+  formatRelativeTime,
+  getActiveDaysDesc,
+} from "../../lib/format.ts";
+import { repoUrl } from "../../lib/url.ts";
+
+const today = getTodayUtc();
+const allRepos = loadAllRepos();
+
+const rows = allRepos
+  .map((item) => {
+    const activeDays = getActiveDaysDesc(item.days).length;
+    return {
+      repo: item.repo,
+      activeDays,
+    };
+  })
+  .sort((a, b) => {
+    const pa = a.repo.pushed_at ?? "";
+    const pb = b.repo.pushed_at ?? "";
+    if (pa !== pb) return pb.localeCompare(pa);
+    return b.repo.stargazers_count - a.repo.stargazers_count;
+  });
+
+const languages = [
+  ...new Set(rows.map((r) => r.repo.language).filter((l): l is string => Boolean(l))),
+].sort((a, b) => a.localeCompare(b));
+
+const initialVisibleCount = rows.filter((r) => !r.repo.archived).length;
+---
+
+<BaseLayout title="repos · contributions" activeNav="repos">
+  <h1>Repositories</h1>
+
+  <div class="controls">
+    <div class="controls-group">
+      <label class="control-label">
+        <span>language</span>
+        <select id="lang-filter" class="control-select">
+          <option value="">all</option>
+          {languages.map((lang) => <option value={lang}>{lang}</option>)}
+          <option value="__none__">(none)</option>
+        </select>
+      </label>
+
+      <label class="control-label">
+        <input id="show-archived" class="control-checkbox" type="checkbox" />
+        <span>show archived</span>
+      </label>
+    </div>
+
+    <span id="repo-count" class="mono muted">
+      {initialVisibleCount} / {rows.length}
+    </span>
+  </div>
+
+  <div class="data-table-wrap">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>repository</th>
+          <th>lang</th>
+          <th class="num">stars</th>
+          <th class="num">pushed</th>
+          <th class="num">active days</th>
+        </tr>
+      </thead>
+      <tbody id="repos-tbody">
+        {
+          rows.map(({ repo, activeDays }) => (
+            <tr
+              data-lang={repo.language ?? "__none__"}
+              data-archived={repo.archived ? "1" : "0"}
+              hidden={repo.archived ? true : undefined}
+            >
+              <td>
+                <a class="repo-name" href={repoUrl(repo.full_name)}>
+                  {repo.name}
+                </a>
+                {repo.archived && <span class="tag-muted">archived</span>}
+                {repo.fork && <span class="tag-muted">fork</span>}
+              </td>
+              <td class="mono muted">{repo.language ?? "—"}</td>
+              <td class="num mono">{repo.stargazers_count}</td>
+              <td class="num mono muted">
+                {repo.pushed_at ? (
+                  <time
+                    datetime={repo.pushed_at}
+                    title={formatAbsoluteUtc(repo.pushed_at)}
+                  >
+                    {formatRelativeTime(repo.pushed_at, today)}
+                  </time>
+                ) : (
+                  "—"
+                )}
+              </td>
+              <td class="num mono">{activeDays}</td>
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+  </div>
+
+  <script is:inline>
+    (() => {
+      const langSelect = document.getElementById("lang-filter");
+      const archivedBox = document.getElementById("show-archived");
+      const tbody = document.getElementById("repos-tbody");
+      const countEl = document.getElementById("repo-count");
+      if (!langSelect || !archivedBox || !tbody || !countEl) return;
+
+      const rows = Array.from(tbody.querySelectorAll("tr"));
+      const total = rows.length;
+
+      const apply = () => {
+        const lang = langSelect.value;
+        const showArchived = archivedBox.checked;
+        let visible = 0;
+        for (const row of rows) {
+          const isArchived = row.getAttribute("data-archived") === "1";
+          const rowLang = row.getAttribute("data-lang") || "__none__";
+          const ok = (showArchived || !isArchived) && (!lang || rowLang === lang);
+          row.hidden = !ok;
+          if (ok) visible++;
+        }
+        countEl.textContent = visible + " / " + total;
+      };
+
+      langSelect.addEventListener("change", apply);
+      archivedBox.addEventListener("change", apply);
+    })();
+  </script>
+</BaseLayout>

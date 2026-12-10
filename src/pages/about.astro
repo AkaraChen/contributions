@@ -1,0 +1,120 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { CYCLE_DAYS, EPOCH, getSpotlightForDate } from "../lib/data.ts";
+import { dayUrl, repoUrl } from "../lib/url.ts";
+
+const exampleDates = ["2026-05-17", "2026-12-09", "2026-12-10"];
+const examples = exampleDates.map((d) => getSpotlightForDate(d));
+---
+
+<BaseLayout title="about · contributions" activeNav="about">
+  <article class="prose">
+    <h1>How the spotlight works</h1>
+    <p class="secondary">
+      Every day, this site highlights one slice of public, non-archived,
+      non-fork repositories from <code>AkaraChen</code>. Over each 14-day
+      cycle, every eligible repository appears exactly once, in a deterministic
+      order.
+    </p>
+
+    <h2>Constants and calendar formulas</h2>
+    <p>
+      All dates are interpreted at UTC midnight (<code>00:00:00Z</code>) using
+      the constants in <code>scripts/spotlight/algorithm.ts</code>:
+    </p>
+    <pre><code>EPOCH      = "{EPOCH}"
+CYCLE_DAYS = {CYCLE_DAYS}
+MS_PER_DAY = 86_400_000
+
+dayIndex   = Math.floor((utcMidnight(date) - utcMidnight(EPOCH)) / MS_PER_DAY)
+cycleIndex = Math.floor(dayIndex / CYCLE_DAYS)
+dayInCycle = ((dayIndex % CYCLE_DAYS) + CYCLE_DAYS) % CYCLE_DAYS  // 0..13</code></pre>
+    <p>
+      In the UI, <code>dayInCycle</code> is displayed 1-based as{" "}
+      <code>Day &#123;dayInCycle + 1&#125; of {CYCLE_DAYS}</code>.
+    </p>
+
+    <h2>Seed derivation and independence from repo data</h2>
+    <p>
+      The PRNG seed for a cycle is derived solely from <code>cycleIndex</code>:
+    </p>
+    <pre><code>seed = xmur3(`contributions/v1/cycle/$&#123;cycleIndex&#125;`)()
+rng  = mulberry32(seed)</code></pre>
+    <p>
+      <strong>The seed is completely independent of repository data.</strong>{" "}
+      Star counts, push timestamps, commit totals, descriptions, and repository
+      names never enter the hash. Both <code>xmur3</code> and{" "}
+      <code>mulberry32</code> use pure 32-bit integer arithmetic (
+      <code>Math.imul</code> and bit shifts), so the same <code>cycleIndex</code>{" "}
+      produces the bit-exact same PRNG sequence on every machine and runtime.
+    </p>
+    <p>
+      Because the seed depends only on the calendar cycle—and not on mutable
+      metrics—rebuilding the site later or visiting the same date again always
+      yields the exact same slice.
+    </p>
+
+    <h2>Eligibility, cycle snapshots, shuffle, and slicing</h2>
+    <ol>
+      <li>
+        <strong>Pool filtering &amp; canonical sort:</strong> Filter repositories
+        where <code>private !== true</code>, <code>!archived</code>, and{" "}
+        <code>!fork</code> (unless <code>--include-forks</code> is passed), then
+        sort by <code>full_name</code> using strict ASCII code-unit comparison (
+        <code>a &lt; b ? -1 : a &gt; b ? 1 : 0</code>, never{" "}
+        <code>localeCompare</code>).
+      </li>
+      <li>
+        <strong>Cycle snapshot:</strong> On <code>dayInCycle === 0</code>, if{" "}
+        <code>data/cycles/&lt;cycleIndex&gt;.json</code> does not yet exist, the
+        sorted pool is frozen into a snapshot file for that cycle. All 14 days
+        of the cycle read from that snapshot so adding or archiving a repository
+        mid-cycle cannot shift any day's slice.
+      </li>
+      <li>
+        <strong>Fisher–Yates shuffle:</strong> Iterate{" "}
+        <code>i = n - 1</code> down to <code>1</code>, pick{" "}
+        <code>j = Math.floor(rng() * (i + 1))</code>, and swap{" "}
+        <code>arr[i]</code> with <code>arr[j]</code>.
+      </li>
+      <li>
+        <strong>Partition into 14 slices:</strong> For{" "}
+        <code>i = 0 .. 13</code>:
+        <pre><code>start = Math.floor((i * n) / 14)
+end   = Math.floor(((i + 1) * n) / 14)
+slice = shuffled.slice(start, end)</code></pre>
+        Today's spotlight is <code>chunks[dayInCycle]</code>.
+      </li>
+    </ol>
+
+    <h2>Real examples</h2>
+    <p>
+      The slices below are generated directly from{" "}
+      <code>scripts/spotlight/algorithm.ts</code> against the current dataset (
+      <code>bun run spotlight --date YYYY-MM-DD</code>):
+    </p>
+
+    {
+      examples.map(({ result }) => (
+        <section>
+          <h3>
+            <a class="mono" href={dayUrl(result.date)}>
+              {result.date}
+            </a>{" "}
+            <span class="mono muted">
+              (dayIndex={result.dayIndex}, cycle={result.cycleIndex}, dayInCycle=
+              {result.dayInCycle}, pool={result.poolSize})
+            </span>
+          </h3>
+          <ul>
+            {result.spotlight.map((fullName) => (
+              <li class="mono">
+                <a href={repoUrl(fullName)}>{fullName}</a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))
+    }
+  </article>
+</BaseLayout>

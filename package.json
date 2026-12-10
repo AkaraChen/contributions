@@ -4,11 +4,20 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
     "crawl": "bun run scripts/crawl/cli.ts",
     "spotlight": "bun run scripts/spotlight/cli.ts",
     "test": "bun test"
   },
   "devDependencies": {
-    "@types/bun": "latest"
+    "@astrojs/check": "^0.9.12",
+    "@types/bun": "latest",
+    "typescript": "^5.9"
+  },
+  "dependencies": {
+    "astro": "^7.5.0"
   }
 }

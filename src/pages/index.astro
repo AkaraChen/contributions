@@ -1,0 +1,12 @@
+---
+import SpotlightView from "../components/SpotlightView.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { getSpotlightForDate, getTodayUtc } from "../lib/data.ts";
+
+const today = getTodayUtc();
+const { result, repos } = getSpotlightForDate(today);
+---
+
+<BaseLayout title={`contributions · ${today}`} activeNav="today">
+  <SpotlightView result={result} repos={repos} today={today} isHome={true} />
+</BaseLayout>

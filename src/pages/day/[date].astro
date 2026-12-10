@@ -1,0 +1,27 @@
+---
+import SpotlightView from "../../components/SpotlightView.astro";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { EPOCH, getSpotlightForDate, getTodayUtc } from "../../lib/data.ts";
+import { getDateRange } from "../../lib/format.ts";
+
+export function getStaticPaths() {
+  const today = getTodayUtc();
+  const dates = getDateRange(EPOCH, today);
+  return dates.map((date) => ({
+    params: { date },
+    props: { date, today },
+  }));
+}
+
+interface Props {
+  date: string;
+  today: string;
+}
+
+const { date, today } = Astro.props;
+const { result, repos } = getSpotlightForDate(date);
+---
+
+<BaseLayout title={`${date} · contributions`} activeNav={date === today ? "today" : undefined}>
+  <SpotlightView result={result} repos={repos} today={today} isHome={false} />
+</BaseLayout>

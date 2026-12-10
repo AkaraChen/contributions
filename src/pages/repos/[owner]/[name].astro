@@ -1,0 +1,333 @@
+---
+import type { RepoDataFile } from "../../../../scripts/crawl/types.ts";
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { getTodayUtc, loadAllRepos } from "../../../lib/data.ts";
+import {
+  buildMonthlyCommits,
+  buildYearHeatmap,
+  formatAbsoluteUtc,
+  formatRelativeTime,
+  getActiveDaysDesc,
+} from "../../../lib/format.ts";
+
+export function getStaticPaths() {
+  const today = getTodayUtc();
+  return loadAllRepos().map((data) => {
+    const [owner, name] = data.repo.full_name.split("/");
+    return {
+      params: { owner, name },
+      props: { data, today },
+    };
+  });
+}
+
+interface Props {
+  data: RepoDataFile;
+  today: string;
+}
+
+const { data, today } = Astro.props;
+const { repo, days } = data;
+
+const heatmap = buildYearHeatmap(days, today);
+const monthly = buildMonthlyCommits(days);
+const activeDays = getActiveDaysDesc(days);
+
+const RECENT_LIMIT = 40;
+const recentVisible = activeDays.slice(0, RECENT_LIMIT);
+const recentOverflow = activeDays.slice(RECENT_LIMIT);
+
+// Heatmap SVG geometry (7 rows, Mon..Sun)
+const cellSize = 11;
+const cellGap = 2;
+const cellStep = cellSize + cellGap;
+const hmLeftPad = 26;
+const hmTopPad = 16;
+const hmWidth = hmLeftPad + heatmap.weeks.length * cellStep + 22;
+const hmHeight = hmTopPad + 7 * cellStep + 2;
+const dayLabels = [
+  { row: 0, label: "Mon" },
+  { row: 2, label: "Wed" },
+  { row: 4, label: "Fri" },
+];
+
+// Monthly bar chart SVG geometry (full history)
+const barWidth = 10;
+const barGap = 3;
+const barStep = barWidth + barGap;
+const chartHeight = 110;
+const chartTopPad = 12;
+const chartBottomPad = 20;
+const chartLeftPad = 32;
+const chartWidth = Math.max(
+  320,
+  chartLeftPad + monthly.points.length * barStep + 8,
+);
+const chartSvgHeight = chartTopPad + chartHeight + chartBottomPad;
+---
+
+<BaseLayout
+  title={`${repo.full_name} · contributions`}
+  description={repo.description ?? `${repo.full_name} contribution history`}
+  activeNav="repos"
+>
+  <header class="repo-header">
+    <div class="repo-title-row">
+      <h1>{repo.full_name}</h1>
+      <a
+        class="mono muted"
+        href={`https://github.com/${repo.full_name}`}
+        rel="noopener noreferrer"
+        target="_blank"
+      >
+        github ↗
+      </a>
+    </div>
+
+    {repo.description && <p class="repo-header-desc">{repo.description}</p>}
+
+    <div class="repo-meta-grid">
+      {repo.language && <span>{repo.language}</span>}
+      <span>created {repo.created_at.slice(0, 10)}</span>
+      {
+        repo.pushed_at && (
+          <span title={formatAbsoluteUtc(repo.pushed_at)}>
+            pushed {formatRelativeTime(repo.pushed_at, today)}
+          </span>
+        )
+      }
+      <span>★ {repo.stargazers_count}</span>
+      <span>forks {repo.forks_count}</span>
+      {repo.archived && <span>archived</span>}
+      {repo.fork && <span>fork</span>}
+    </div>
+  </header>
+
+  <section>
+    <div class="section-header">
+      <h2>Commits (past year)</h2>
+      <span class="mono muted">
+        {heatmap.totalCommits} {heatmap.totalCommits === 1 ? "commit" : "commits"} · {heatmap.startDate} – {heatmap.endDate}
+      </span>
+    </div>
+
+    <div class="scroll-x">
+      <svg
+        class="heatmap-svg"
+        width={hmWidth}
+        height={hmHeight}
+        viewBox={`0 0 ${hmWidth} ${hmHeight}`}
+        role="img"
+        aria-label={`Commit heatmap for ${repo.full_name} from ${heatmap.startDate} to ${heatmap.endDate}`}
+      >
+        {
+          dayLabels.map(({ row, label }) => (
+            <text
+              x="0"
+              y={hmTopPad + row * cellStep + 9}
+              class="chart-label"
+            >
+              {label}
+            </text>
+          ))
+        }
+
+        {
+          heatmap.weeks.map((week, wIdx) => (
+            <g transform={`translate(${hmLeftPad + wIdx * cellStep}, 0)`}>
+              {week.monthLabel && (
+                <text x="0" y="10" class="chart-label">
+                  {week.monthLabel}
+                </text>
+              )}
+              {week.cells.map((cell, rowIdx) =>
+                cell.inRange ? (
+                  <rect
+                    x="0"
+                    y={hmTopPad + rowIdx * cellStep}
+                    width={cellSize}
+                    height={cellSize}
+                    class={`hm-cell hm-${cell.level}`}
+                  >
+                    <title>
+                      {cell.date} · {cell.commits}{" "}
+                      {cell.commits === 1 ? "commit" : "commits"}
+                    </title>
+                  </rect>
+                ) : null,
+              )}
+            </g>
+          ))
+        }
+      </svg>
+    </div>
+
+    <div class="heatmap-legend" aria-hidden="true">
+      <span>less</span>
+      <span class="legend-swatch" style="background: var(--hm-0)"></span>
+      <span class="legend-swatch" style="background: var(--hm-1)"></span>
+      <span class="legend-swatch" style="background: var(--hm-2)"></span>
+      <span class="legend-swatch" style="background: var(--hm-3)"></span>
+      <span class="legend-swatch" style="background: var(--hm-4)"></span>
+      <span>more</span>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-header">
+      <h2>Commits by month (all history)</h2>
+      {
+        monthly.points.length > 0 && (
+          <span class="mono muted">
+            {monthly.totalCommits} {monthly.totalCommits === 1 ? "commit" : "commits"} · {monthly.points[0].month} –{" "}
+            {monthly.points[monthly.points.length - 1].month}
+          </span>
+        )
+      }
+    </div>
+
+    {
+      monthly.points.length === 0 ? (
+        <p class="secondary">No commit history recorded.</p>
+      ) : (
+        <div class="scroll-x">
+          <svg
+            class="monthly-svg"
+            width={chartWidth}
+            height={chartSvgHeight}
+            viewBox={`0 0 ${chartWidth} ${chartSvgHeight}`}
+            role="img"
+            aria-label={`Monthly commit totals for ${repo.full_name} across all history`}
+          >
+            <text x="0" y={chartTopPad + 8} class="chart-label">
+              {monthly.maxCommits}
+            </text>
+            <text x="0" y={chartTopPad + chartHeight} class="chart-label">
+              0
+            </text>
+            <line
+              x1={chartLeftPad}
+              y1={chartTopPad + chartHeight}
+              x2={chartWidth}
+              y2={chartTopPad + chartHeight}
+              class="chart-axis"
+            />
+
+            {monthly.points.map((pt, idx) => {
+              const x = chartLeftPad + idx * barStep;
+              const h =
+                pt.commits > 0 && monthly.maxCommits > 0
+                  ? Math.max(2, Math.round((pt.commits / monthly.maxCommits) * chartHeight))
+                  : 0;
+              const y = chartTopPad + chartHeight - h;
+              return (
+                <g>
+                  {h > 0 && (
+                    <rect
+                      x={x}
+                      y={y}
+                      width={barWidth}
+                      height={h}
+                      class="monthly-bar"
+                    >
+                      <title>
+                        {pt.month} · {pt.commits}{" "}
+                        {pt.commits === 1 ? "commit" : "commits"}
+                      </title>
+                    </rect>
+                  )}
+                  {pt.showYearLabel && (
+                    <text
+                      x={x}
+                      y={chartTopPad + chartHeight + 14}
+                      class="chart-label"
+                    >
+                      {pt.year}
+                    </text>
+                  )}
+                </g>
+              );
+            })}
+          </svg>
+        </div>
+      )
+    }
+  </section>
+
+  <section>
+    <div class="section-header">
+      <h2>Recent activity</h2>
+      <span class="mono muted">{activeDays.length} active days</span>
+    </div>
+
+    {
+      activeDays.length === 0 ? (
+        <p class="secondary">No recorded activity days.</p>
+      ) : (
+        <>
+          <div class="data-table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>date</th>
+                  <th class="num">commits</th>
+                  <th class="num">prs</th>
+                  <th class="num">issues</th>
+                  <th class="num">releases</th>
+                </tr>
+              </thead>
+              <tbody>
+                {recentVisible.map((row) => (
+                  <tr>
+                    <td class="mono">{row.date}</td>
+                    <td class="num mono">
+                      {row.commits}
+                      {row.commitsOthers > 0 && (
+                        <span class="muted" title={`${row.commitsOthers} commits by others`}>
+                          {" "}(+{row.commitsOthers})
+                        </span>
+                      )}
+                    </td>
+                    <td class="num mono">{row.prs}</td>
+                    <td class="num mono">{row.issues}</td>
+                    <td class="num mono">{row.releases}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+
+          {recentOverflow.length > 0 && (
+            <details class="details-more">
+              <summary>
+                show {recentOverflow.length} earlier active days
+              </summary>
+              <div class="data-table-wrap">
+                <table class="data-table">
+                  <tbody>
+                    {recentOverflow.map((row) => (
+                      <tr>
+                        <td class="mono">{row.date}</td>
+                        <td class="num mono">
+                      {row.commits}
+                      {row.commitsOthers > 0 && (
+                        <span class="muted" title={`${row.commitsOthers} commits by others`}>
+                          {" "}(+{row.commitsOthers})
+                        </span>
+                      )}
+                    </td>
+                        <td class="num mono">{row.prs}</td>
+                        <td class="num mono">{row.issues}</td>
+                        <td class="num mono">{row.releases}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </details>
+          )}
+        </>
+      )
+    }
+  </section>
+</BaseLayout>

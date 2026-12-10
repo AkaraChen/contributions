@@ -1,0 +1,16 @@
+{
+  "repo": {
+    "name": "setup-fakes3",
+    "full_name": "AkaraChen/setup-fakes3",
+    "description": "GitHub Action: install fakes3, an in-memory S3 server for tests, and start it in the background",
+    "language": "TypeScript",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-11-02T12:12:28Z",
+    "pushed_at": "2026-11-02T12:13:50Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {}
+}

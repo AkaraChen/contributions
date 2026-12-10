@@ -1,0 +1,24 @@
+{
+  "repo": {
+    "name": "uk-postcode-polygons",
+    "full_name": "AkaraChen/uk-postcode-polygons",
+    "description": "a dump of the UK postcode polygons from wikipedia in KML and GeoJSON format",
+    "language": "Shell",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2024-02-23T03:52:04Z",
+    "pushed_at": "2024-02-23T04:17:03Z",
+    "archived": false,
+    "fork": true
+  },
+  "days": {
+    "2024-02-23": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

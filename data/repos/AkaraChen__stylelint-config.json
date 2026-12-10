@@ -1,0 +1,80 @@
+{
+  "repo": {
+    "name": "stylelint-config",
+    "full_name": "AkaraChen/stylelint-config",
+    "description": "Just my stylelint config.",
+    "language": "JavaScript",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2022-12-28T09:45:13Z",
+    "pushed_at": "2026-08-26T21:13:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {
+    "2022-12-28": {
+      "commits": 7,
+      "commitsOthers": 1,
+      "prs": 2,
+      "issues": 1,
+      "releases": 0
+    },
+    "2022-12-31": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-02-09": {
+      "commits": 1,
+      "commitsOthers": 1,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-03-18": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-04-01": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-04-16": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-07-04": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-04-09": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 7,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-08-01": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 2,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

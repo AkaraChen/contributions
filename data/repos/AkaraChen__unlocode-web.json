@@ -1,0 +1,52 @@
+{
+  "repo": {
+    "name": "unlocode-web",
+    "full_name": "AkaraChen/unlocode-web",
+    "description": null,
+    "language": "TypeScript",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2025-09-24T04:43:40Z",
+    "pushed_at": "2026-04-08T23:26:16Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {
+    "2025-09-24": {
+      "commits": 2,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2025-09-25": {
+      "commits": 3,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2025-09-29": {
+      "commits": 2,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2025-10-13": {
+      "commits": 2,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-04-08": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

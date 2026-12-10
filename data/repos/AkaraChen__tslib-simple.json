@@ -1,0 +1,31 @@
+{
+  "repo": {
+    "name": "tslib-simple",
+    "full_name": "AkaraChen/tslib-simple",
+    "description": "给我的 Rust 人同事来点刀耕火种的 JS 震撼",
+    "language": "JavaScript",
+    "topics": [],
+    "stargazers_count": 1,
+    "forks_count": 0,
+    "created_at": "2023-11-20T01:48:10Z",
+    "pushed_at": "2026-04-08T23:29:02Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {
+    "2023-11-20": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-04-08": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

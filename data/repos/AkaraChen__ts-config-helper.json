@@ -1,0 +1,31 @@
+{
+  "repo": {
+    "name": "ts-config-helper",
+    "full_name": "AkaraChen/ts-config-helper",
+    "description": "这是一个可视化的 TypeScript 配置工具，它能够帮助你配置和学习 TypeScript 配置项",
+    "language": "Vue",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2023-03-24T02:05:01Z",
+    "pushed_at": "2023-04-03T23:33:07Z",
+    "archived": false,
+    "fork": true
+  },
+  "days": {
+    "2023-03-24": {
+      "commits": 1,
+      "commitsOthers": 1,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-03-25": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

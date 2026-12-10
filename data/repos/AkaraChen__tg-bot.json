@@ -1,0 +1,31 @@
+{
+  "repo": {
+    "name": "tg-bot",
+    "full_name": "AkaraChen/tg-bot",
+    "description": "Just my bot...",
+    "language": "TypeScript",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2024-03-25T15:11:15Z",
+    "pushed_at": "2026-04-08T23:35:32Z",
+    "archived": true,
+    "fork": false
+  },
+  "days": {
+    "2024-03-25": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-04-08": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

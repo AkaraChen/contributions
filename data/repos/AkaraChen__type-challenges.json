@@ -1,0 +1,31 @@
+{
+  "repo": {
+    "name": "type-challenges",
+    "full_name": "AkaraChen/type-challenges",
+    "description": null,
+    "language": "TypeScript",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2022-10-15T11:27:00Z",
+    "pushed_at": "2022-10-16T11:58:40Z",
+    "archived": true,
+    "fork": false
+  },
+  "days": {
+    "2022-10-15": {
+      "commits": 5,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2022-10-16": {
+      "commits": 2,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

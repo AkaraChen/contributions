@@ -1,0 +1,38 @@
+{
+  "repo": {
+    "name": "zui",
+    "full_name": "AkaraChen/zui",
+    "description": null,
+    "language": "TypeScript",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2024-08-23T03:52:34Z",
+    "pushed_at": "2026-04-15T19:00:12Z",
+    "archived": true,
+    "fork": false
+  },
+  "days": {
+    "2024-08-23": {
+      "commits": 11,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2024-08-24": {
+      "commits": 11,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-04-08": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

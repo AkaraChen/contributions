@@ -1,0 +1,16 @@
+{
+  "repo": {
+    "name": "tauri-typegen",
+    "full_name": "AkaraChen/tauri-typegen",
+    "description": "A rust crate that automatically generates TypeScript models and bindings from your Tauri commands",
+    "language": null,
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-04-27T04:31:13Z",
+    "pushed_at": "2026-04-27T04:47:18Z",
+    "archived": false,
+    "fork": true
+  },
+  "days": {}
+}

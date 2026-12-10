@@ -1,0 +1,409 @@
+{
+  "repo": {
+    "name": "todo",
+    "full_name": "AkaraChen/todo",
+    "description": null,
+    "language": "TypeScript",
+    "topics": [],
+    "stargazers_count": 3,
+    "forks_count": 1,
+    "created_at": "2022-11-15T11:35:11Z",
+    "pushed_at": "2026-08-26T16:16:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {
+    "2022-11-15": {
+      "commits": 1,
+      "commitsOthers": 1,
+      "prs": 1,
+      "issues": 1,
+      "releases": 0
+    },
+    "2022-11-16": {
+      "commits": 6,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2022-11-17": {
+      "commits": 7,
+      "commitsOthers": 1,
+      "prs": 2,
+      "issues": 0,
+      "releases": 0
+    },
+    "2022-11-18": {
+      "commits": 1,
+      "commitsOthers": 1,
+      "prs": 2,
+      "issues": 0,
+      "releases": 0
+    },
+    "2022-11-19": {
+      "commits": 0,
+      "commitsOthers": 1,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2022-11-20": {
+      "commits": 1,
+      "commitsOthers": 1,
+      "prs": 2,
+      "issues": 0,
+      "releases": 0
+    },
+    "2022-11-21": {
+      "commits": 3,
+      "commitsOthers": 2,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2022-11-23": {
+      "commits": 1,
+      "commitsOthers": 1,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2022-11-25": {
+      "commits": 1,
+      "commitsOthers": 1,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2022-11-26": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2022-11-27": {
+      "commits": 1,
+      "commitsOthers": 2,
+      "prs": 2,
+      "issues": 0,
+      "releases": 0
+    },
+    "2022-11-28": {
+      "commits": 2,
+      "commitsOthers": 1,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2022-11-29": {
+      "commits": 0,
+      "commitsOthers": 1,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2022-11-30": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2022-12-01": {
+      "commits": 1,
+      "commitsOthers": 1,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2022-12-02": {
+      "commits": 1,
+      "commitsOthers": 2,
+      "prs": 2,
+      "issues": 0,
+      "releases": 0
+    },
+    "2022-12-03": {
+      "commits": 2,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2022-12-04": {
+      "commits": 0,
+      "commitsOthers": 1,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2022-12-07": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2022-12-09": {
+      "commits": 2,
+      "commitsOthers": 2,
+      "prs": 2,
+      "issues": 0,
+      "releases": 0
+    },
+    "2022-12-12": {
+      "commits": 0,
+      "commitsOthers": 1,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2022-12-14": {
+      "commits": 1,
+      "commitsOthers": 1,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2022-12-15": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2022-12-18": {
+      "commits": 1,
+      "commitsOthers": 1,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2022-12-20": {
+      "commits": 1,
+      "commitsOthers": 1,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2022-12-21": {
+      "commits": 0,
+      "commitsOthers": 1,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2022-12-22": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2022-12-23": {
+      "commits": 1,
+      "commitsOthers": 1,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2022-12-28": {
+      "commits": 1,
+      "commitsOthers": 1,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2022-12-30": {
+      "commits": 1,
+      "commitsOthers": 1,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-01-06": {
+      "commits": 1,
+      "commitsOthers": 1,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-01-11": {
+      "commits": 1,
+      "commitsOthers": 2,
+      "prs": 2,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-01-13": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-01-23": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-01-24": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-01-31": {
+      "commits": 1,
+      "commitsOthers": 2,
+      "prs": 2,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-02-02": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-02-04": {
+      "commits": 1,
+      "commitsOthers": 1,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-02-10": {
+      "commits": 1,
+      "commitsOthers": 1,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-02-13": {
+      "commits": 0,
+      "commitsOthers": 1,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-02-14": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-02-18": {
+      "commits": 0,
+      "commitsOthers": 1,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-02-27": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-03-04": {
+      "commits": 0,
+      "commitsOthers": 2,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-03-07": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-03-10": {
+      "commits": 0,
+      "commitsOthers": 1,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-03-13": {
+      "commits": 0,
+      "commitsOthers": 1,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-03-16": {
+      "commits": 0,
+      "commitsOthers": 1,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-03-20": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-04-11": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-04-20": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-05-03": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-05-06": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-07-12": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-07-15": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-04-09": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 6,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

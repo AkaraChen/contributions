@@ -1,0 +1,31 @@
+{
+  "repo": {
+    "name": "ungh-client",
+    "full_name": "AkaraChen/ungh-client",
+    "description": "An unofficial client for the UNGH API, statically typed and easy to use.",
+    "language": "TypeScript",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2024-08-14T04:51:39Z",
+    "pushed_at": "2026-04-15T17:26:00Z",
+    "archived": true,
+    "fork": false
+  },
+  "days": {
+    "2024-10-27": {
+      "commits": 2,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-04-08": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

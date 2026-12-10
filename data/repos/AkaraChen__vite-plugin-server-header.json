@@ -1,0 +1,31 @@
+{
+  "repo": {
+    "name": "vite-plugin-server-header",
+    "full_name": "AkaraChen/vite-plugin-server-header",
+    "description": "A Vite plugin to add custom headers to the server",
+    "language": "TypeScript",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2024-04-29T02:56:26Z",
+    "pushed_at": "2026-04-15T17:29:16Z",
+    "archived": true,
+    "fork": false
+  },
+  "days": {
+    "2024-04-29": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-04-08": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

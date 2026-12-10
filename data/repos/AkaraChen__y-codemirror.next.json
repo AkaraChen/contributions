@@ -1,0 +1,24 @@
+{
+  "repo": {
+    "name": "y-codemirror.next",
+    "full_name": "AkaraChen/y-codemirror.next",
+    "description": "Collaborative extensions for CodeMirror6",
+    "language": "JavaScript",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2023-06-09T13:43:10Z",
+    "pushed_at": "2023-06-09T13:43:29Z",
+    "archived": false,
+    "fork": true
+  },
+  "days": {
+    "2023-06-09": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

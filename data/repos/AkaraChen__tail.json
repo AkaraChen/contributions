@@ -1,0 +1,24 @@
+{
+  "repo": {
+    "name": "tail",
+    "full_name": "AkaraChen/tail",
+    "description": "A simple script to watch a file and output file change when append new line.",
+    "language": "TypeScript",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2023-07-16T05:57:40Z",
+    "pushed_at": "2026-04-15T11:49:18Z",
+    "archived": true,
+    "fork": false
+  },
+  "days": {
+    "2023-07-16": {
+      "commits": 3,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

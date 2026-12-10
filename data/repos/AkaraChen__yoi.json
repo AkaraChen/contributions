@@ -1,0 +1,73 @@
+{
+  "repo": {
+    "name": "yoi",
+    "full_name": "AkaraChen/yoi",
+    "description": "Yoi CLI: current deploy state (DEPLOY.md) and append-only deploy log",
+    "language": "TypeScript",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-08-16T10:20:56Z",
+    "pushed_at": "2026-09-01T06:38:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {
+    "2026-08-16": {
+      "commits": 6,
+      "commitsOthers": 0,
+      "prs": 4,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-08-17": {
+      "commits": 25,
+      "commitsOthers": 0,
+      "prs": 11,
+      "issues": 0,
+      "releases": 1
+    },
+    "2026-08-18": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-08-21": {
+      "commits": 3,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-08-27": {
+      "commits": 10,
+      "commitsOthers": 8,
+      "prs": 1,
+      "issues": 0,
+      "releases": 1
+    },
+    "2026-08-29": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-08-30": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-09-01": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "repo": {
+    "name": "turborepo-nextjs-hono-starter",
+    "full_name": "AkaraChen/turborepo-nextjs-hono-starter",
+    "description": null,
+    "language": "TypeScript",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2024-08-05T04:17:36Z",
+    "pushed_at": "2026-04-15T19:28:03Z",
+    "archived": true,
+    "fork": false
+  },
+  "days": {
+    "2024-08-05": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-04-08": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

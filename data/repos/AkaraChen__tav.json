@@ -1,0 +1,31 @@
+{
+  "repo": {
+    "name": "tav",
+    "full_name": "AkaraChen/tav",
+    "description": "A Tauri versioner CLI written in Go",
+    "language": "Go",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-04-06T14:07:30Z",
+    "pushed_at": "2026-04-08T23:49:10Z",
+    "archived": true,
+    "fork": false
+  },
+  "days": {
+    "2026-04-06": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 1
+    },
+    "2026-04-08": {
+      "commits": 2,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 1
+    }
+  }
+}

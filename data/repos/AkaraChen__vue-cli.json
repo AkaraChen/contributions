@@ -1,0 +1,31 @@
+{
+  "repo": {
+    "name": "vue-cli",
+    "full_name": "AkaraChen/vue-cli",
+    "description": "🛠️ webpack-based tooling for Vue.js Development",
+    "language": "JavaScript",
+    "topics": [],
+    "stargazers_count": 1,
+    "forks_count": 0,
+    "created_at": "2023-02-24T03:27:02Z",
+    "pushed_at": "2023-02-25T00:35:21Z",
+    "archived": false,
+    "fork": true
+  },
+  "days": {
+    "2023-02-24": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-02-25": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "repo": {
+    "name": "valid-identifier-js",
+    "full_name": "AkaraChen/valid-identifier-js",
+    "description": null,
+    "language": "TypeScript",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2023-02-06T05:02:25Z",
+    "pushed_at": "2026-08-26T11:55:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {
+    "2023-02-06": {
+      "commits": 8,
+      "commitsOthers": 2,
+      "prs": 2,
+      "issues": 1,
+      "releases": 0
+    },
+    "2023-02-10": {
+      "commits": 1,
+      "commitsOthers": 2,
+      "prs": 2,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-02-12": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-02-13": {
+      "commits": 1,
+      "commitsOthers": 2,
+      "prs": 2,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-02-14": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-02-19": {
+      "commits": 0,
+      "commitsOthers": 1,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-02-20": {
+      "commits": 0,
+      "commitsOthers": 1,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-02-25": {
+      "commits": 0,
+      "commitsOthers": 1,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-02-26": {
+      "commits": 0,
+      "commitsOthers": 1,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-02-28": {
+      "commits": 0,
+      "commitsOthers": 1,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-03-01": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-03-02": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-03-04": {
+      "commits": 0,
+      "commitsOthers": 3,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-03-06": {
+      "commits": 0,
+      "commitsOthers": 1,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-03-09": {
+      "commits": 0,
+      "commitsOthers": 1,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-03-11": {
+      "commits": 0,
+      "commitsOthers": 1,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-03-15": {
+      "commits": 0,
+      "commitsOthers": 1,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-03-17": {
+      "commits": 0,
+      "commitsOthers": 2,
+      "prs": 2,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-03-20": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-03-23": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-03-24": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-03-29": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-03-31": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-04-10": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-05-02": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-04-09": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 5,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

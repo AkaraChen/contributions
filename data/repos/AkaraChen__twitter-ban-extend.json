@@ -1,0 +1,48 @@
+{
+  "repo": {
+    "name": "twitter-ban-extend",
+    "full_name": "AkaraChen/twitter-ban-extend",
+    "description": "Hide people with certain emoji in their twitter id.",
+    "language": "TypeScript",
+    "topics": [
+      "chrome-extension",
+      "twitter"
+    ],
+    "stargazers_count": 13,
+    "forks_count": 2,
+    "created_at": "2023-01-16T05:14:38Z",
+    "pushed_at": "2023-01-24T04:34:38Z",
+    "archived": true,
+    "fork": false
+  },
+  "days": {
+    "2023-01-16": {
+      "commits": 6,
+      "commitsOthers": 1,
+      "prs": 3,
+      "issues": 1,
+      "releases": 1
+    },
+    "2023-01-23": {
+      "commits": 6,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 1
+    },
+    "2023-01-24": {
+      "commits": 3,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-02-03": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 1,
+      "releases": 0
+    }
+  }
+}

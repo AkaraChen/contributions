@@ -1,0 +1,24 @@
+{
+  "repo": {
+    "name": "swift-fmt-spike",
+    "full_name": "AkaraChen/swift-fmt-spike",
+    "description": "Feasibility spike: apple/swift-format embedded in Rust via C-ABI static library",
+    "language": "Swift",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-11-25T13:13:11Z",
+    "pushed_at": "2026-11-25T19:23:16Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {
+    "2026-11-25": {
+      "commits": 20,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

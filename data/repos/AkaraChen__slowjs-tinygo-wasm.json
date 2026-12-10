@@ -1,0 +1,24 @@
+{
+  "repo": {
+    "name": "slowjs-tinygo-wasm",
+    "full_name": "AkaraChen/slowjs-tinygo-wasm",
+    "description": "liustack/quickjs compiled with TinyGo to WebAssembly: a pure-Go JavaScript engine running in WASM.",
+    "language": "C",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-11-13T07:28:15Z",
+    "pushed_at": "2026-11-13T08:04:32Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {
+    "2026-11-13": {
+      "commits": 2,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

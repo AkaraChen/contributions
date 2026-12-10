@@ -1,0 +1,24 @@
+{
+  "repo": {
+    "name": "nextjs-reproduction-page-dir",
+    "full_name": "AkaraChen/nextjs-reproduction-page-dir",
+    "description": null,
+    "language": "TypeScript",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2023-06-02T10:16:29Z",
+    "pushed_at": "2026-04-15T11:17:49Z",
+    "archived": true,
+    "fork": false
+  },
+  "days": {
+    "2023-06-02": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

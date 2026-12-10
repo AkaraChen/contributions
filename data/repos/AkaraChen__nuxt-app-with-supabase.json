@@ -1,0 +1,24 @@
+{
+  "repo": {
+    "name": "nuxt-app-with-supabase",
+    "full_name": "AkaraChen/nuxt-app-with-supabase",
+    "description": null,
+    "language": "TypeScript",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2023-10-17T12:46:23Z",
+    "pushed_at": "2026-04-08T23:45:43Z",
+    "archived": true,
+    "fork": false
+  },
+  "days": {
+    "2026-04-08": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "repo": {
+    "name": "practice-standard",
+    "full_name": "AkaraChen/practice-standard",
+    "description": "Limit Lab Practice Standard - Limit实验室实践标准",
+    "language": "JavaScript",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2023-06-12T05:48:19Z",
+    "pushed_at": "2023-06-12T06:54:04Z",
+    "archived": false,
+    "fork": true
+  },
+  "days": {
+    "2023-06-12": {
+      "commits": 3,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

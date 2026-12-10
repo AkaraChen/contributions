@@ -1,0 +1,16 @@
+{
+  "repo": {
+    "name": "monaco-vscode-api",
+    "full_name": "AkaraChen/monaco-vscode-api",
+    "description": "VSCode public API plugged on the monaco editor",
+    "language": null,
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2024-04-30T04:59:48Z",
+    "pushed_at": "2024-04-29T12:29:19Z",
+    "archived": false,
+    "fork": true
+  },
+  "days": {}
+}

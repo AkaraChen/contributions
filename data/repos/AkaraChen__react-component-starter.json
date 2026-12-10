@@ -1,0 +1,94 @@
+{
+  "repo": {
+    "name": "react-component-starter",
+    "full_name": "AkaraChen/react-component-starter",
+    "description": null,
+    "language": "TypeScript",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2023-03-04T08:54:00Z",
+    "pushed_at": "2026-08-29T11:56:12Z",
+    "archived": true,
+    "fork": false
+  },
+  "days": {
+    "2023-03-04": {
+      "commits": 3,
+      "commitsOthers": 1,
+      "prs": 1,
+      "issues": 1,
+      "releases": 0
+    },
+    "2023-03-06": {
+      "commits": 4,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-03-15": {
+      "commits": 3,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-03-18": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-05-12": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-06-28": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-07-06": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-04-15": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 2,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-04-19": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 2,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-04-30": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 2,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-05-02": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 2,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

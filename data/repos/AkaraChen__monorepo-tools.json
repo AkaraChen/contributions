@@ -1,0 +1,108 @@
+{
+  "repo": {
+    "name": "monorepo-tools",
+    "full_name": "AkaraChen/monorepo-tools",
+    "description": null,
+    "language": "TypeScript",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2024-04-26T14:25:02Z",
+    "pushed_at": "2026-04-15T16:13:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {
+    "2024-04-26": {
+      "commits": 2,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2024-04-28": {
+      "commits": 4,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2024-08-08": {
+      "commits": 4,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2024-08-21": {
+      "commits": 3,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2024-08-24": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2024-08-25": {
+      "commits": 2,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2024-09-16": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2025-06-06": {
+      "commits": 10,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2025-06-09": {
+      "commits": 6,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2025-10-30": {
+      "commits": 1,
+      "commitsOthers": 2,
+      "prs": 2,
+      "issues": 0,
+      "releases": 0
+    },
+    "2025-12-26": {
+      "commits": 9,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-01-23": {
+      "commits": 13,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-04-08": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

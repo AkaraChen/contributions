@@ -1,0 +1,24 @@
+{
+  "repo": {
+    "name": "omarchy-vitesse-light-soft-theme",
+    "full_name": "AkaraChen/omarchy-vitesse-light-soft-theme",
+    "description": "Vitesse light-soft theme for Omarchy",
+    "language": null,
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-10-25T09:08:34Z",
+    "pushed_at": "2026-11-07T05:03:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {
+    "2026-11-07": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

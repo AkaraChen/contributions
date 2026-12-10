@@ -1,0 +1,31 @@
+{
+  "repo": {
+    "name": "reverse-challenge",
+    "full_name": "AkaraChen/reverse-challenge",
+    "description": "哈姆，哈姆，哈姆，哈姆的哈的贝哈姆哈姆的的哈贝贝，哈姆的哈的贝哈姆哈姆的哈贝贝，哈姆，哈姆。",
+    "language": "TypeScript",
+    "topics": [],
+    "stargazers_count": 1,
+    "forks_count": 0,
+    "created_at": "2023-08-28T10:31:22Z",
+    "pushed_at": "2026-04-08T23:48:27Z",
+    "archived": true,
+    "fork": false
+  },
+  "days": {
+    "2023-08-28": {
+      "commits": 2,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-04-08": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

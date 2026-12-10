@@ -1,0 +1,31 @@
+{
+  "repo": {
+    "name": "roost",
+    "full_name": "AkaraChen/roost",
+    "description": "Experiment: a Java-like object model for Rust, on top of a tracing GC and proc macros",
+    "language": "Rust",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-11-23T15:18:08Z",
+    "pushed_at": "2026-11-24T02:20:44Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {
+    "2026-11-23": {
+      "commits": 11,
+      "commitsOthers": 1,
+      "prs": 6,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-11-24": {
+      "commits": 7,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

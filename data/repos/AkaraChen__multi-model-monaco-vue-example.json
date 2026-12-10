@@ -1,0 +1,24 @@
+{
+  "repo": {
+    "name": "multi-model-monaco-vue-example",
+    "full_name": "AkaraChen/multi-model-monaco-vue-example",
+    "description": "A example repo for implement a multi-model editor using monaco-editor and vue.",
+    "language": "Vue",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2024-05-08T04:32:08Z",
+    "pushed_at": "2026-04-08T23:10:00Z",
+    "archived": true,
+    "fork": false
+  },
+  "days": {
+    "2026-04-08": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

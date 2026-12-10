@@ -1,0 +1,59 @@
+{
+  "repo": {
+    "name": "prettier-config",
+    "full_name": "AkaraChen/prettier-config",
+    "description": "Just my prettier config.",
+    "language": "JavaScript",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2022-12-28T09:11:20Z",
+    "pushed_at": "2024-08-24T10:13:21Z",
+    "archived": true,
+    "fork": false
+  },
+  "days": {
+    "2022-12-28": {
+      "commits": 5,
+      "commitsOthers": 0,
+      "prs": 2,
+      "issues": 0,
+      "releases": 0
+    },
+    "2022-12-29": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2024-02-12": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2024-04-30": {
+      "commits": 16,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2024-05-30": {
+      "commits": 2,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2024-08-24": {
+      "commits": 4,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

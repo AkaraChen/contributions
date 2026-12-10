@@ -1,0 +1,45 @@
+{
+  "repo": {
+    "name": "oigen",
+    "full_name": "AkaraChen/oigen",
+    "description": "OI/ACM test data generation framework with stress testing support",
+    "language": "Python",
+    "topics": [
+      "acm",
+      "competitive-programming",
+      "oi",
+      "python",
+      "stress-testing",
+      "test-generation"
+    ],
+    "stargazers_count": 0,
+    "forks_count": 1,
+    "created_at": "2026-01-29T17:38:35Z",
+    "pushed_at": "2026-04-08T23:08:42Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {
+    "2026-01-29": {
+      "commits": 8,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-01-30": {
+      "commits": 2,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-04-08": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

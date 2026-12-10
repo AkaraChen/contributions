@@ -1,0 +1,24 @@
+{
+  "repo": {
+    "name": "moejs-tinygo-wasm",
+    "full_name": "AkaraChen/moejs-tinygo-wasm",
+    "description": "Try running MoeForge/moejs on WebAssembly with TinyGo, same approach as slowjs-tinygo-wasm.",
+    "language": "Shell",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-11-13T08:15:17Z",
+    "pushed_at": "2026-11-13T08:44:45Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {
+    "2026-11-13": {
+      "commits": 2,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

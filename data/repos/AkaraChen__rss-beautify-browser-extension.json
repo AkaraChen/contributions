@@ -1,0 +1,31 @@
+{
+  "repo": {
+    "name": "rss-beautify-browser-extension",
+    "full_name": "AkaraChen/rss-beautify-browser-extension",
+    "description": "Redirect to rss.beauty when viewing rss/atom document.",
+    "language": "TypeScript",
+    "topics": [],
+    "stargazers_count": 1,
+    "forks_count": 0,
+    "created_at": "2025-01-10T12:58:00Z",
+    "pushed_at": "2026-04-08T23:48:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {
+    "2025-01-10": {
+      "commits": 2,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-04-08": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

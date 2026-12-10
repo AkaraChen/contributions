@@ -1,0 +1,37 @@
+{
+  "repo": {
+    "name": "rustd-js",
+    "full_name": "AkaraChen/rustd-js",
+    "description": "Bring the Go standard library capabilities that Node lacks to JS as a Node-API native addon",
+    "language": "Rust",
+    "topics": [
+      "go",
+      "napi",
+      "native-addon",
+      "node-api",
+      "stdlib"
+    ],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-09-14T09:13:05Z",
+    "pushed_at": "2026-09-15T14:00:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {
+    "2026-09-14": {
+      "commits": 231,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 30,
+      "releases": 0
+    },
+    "2026-09-15": {
+      "commits": 88,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "repo": {
+    "name": "nsh-fonts",
+    "full_name": "AkaraChen/nsh-fonts",
+    "description": "nsh 原生模块，枚举本机字体家族名（CoreText/DirectWrite/fontconfig/NDK/wasm）",
+    "language": "Rust",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 1,
+    "created_at": "2026-12-05T16:42:39Z",
+    "pushed_at": "2026-12-10T16:32:39Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {
+    "2026-12-05": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-12-06": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 1
+    },
+    "2026-12-07": {
+      "commits": 2,
+      "commitsOthers": 1,
+      "prs": 0,
+      "issues": 0,
+      "releases": 1
+    },
+    "2026-12-10": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 2,
+      "issues": 0,
+      "releases": 1
+    }
+  }
+}

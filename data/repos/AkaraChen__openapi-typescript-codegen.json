@@ -1,0 +1,16 @@
+{
+  "repo": {
+    "name": "openapi-typescript-codegen",
+    "full_name": "AkaraChen/openapi-typescript-codegen",
+    "description": "NodeJS library that generates Typescript or Javascript clients based on the OpenAPI specification",
+    "language": null,
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2024-03-07T08:36:19Z",
+    "pushed_at": "2024-03-07T05:41:59Z",
+    "archived": false,
+    "fork": true
+  },
+  "days": {}
+}

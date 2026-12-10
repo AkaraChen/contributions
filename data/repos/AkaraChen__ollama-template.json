@@ -1,0 +1,31 @@
+{
+  "repo": {
+    "name": "ollama-template",
+    "full_name": "AkaraChen/ollama-template",
+    "description": null,
+    "language": "Dockerfile",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2025-03-26T05:10:48Z",
+    "pushed_at": "2026-04-08T23:06:40Z",
+    "archived": true,
+    "fork": false
+  },
+  "days": {
+    "2025-03-26": {
+      "commits": 2,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-04-08": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

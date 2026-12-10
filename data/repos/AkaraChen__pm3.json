@@ -1,0 +1,38 @@
+{
+  "repo": {
+    "name": "pm3",
+    "full_name": "AkaraChen/pm3",
+    "description": "Process management that speaks human — a user-friendly interactive wrapper for PM2",
+    "language": "TypeScript",
+    "topics": [
+      "cli",
+      "developer-tools",
+      "interactive",
+      "nodejs",
+      "pm2",
+      "process-manager"
+    ],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-03-14T09:22:56Z",
+    "pushed_at": "2026-04-15T16:53:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {
+    "2026-03-14": {
+      "commits": 5,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-04-08": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

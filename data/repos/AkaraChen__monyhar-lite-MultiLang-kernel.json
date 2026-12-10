@@ -1,0 +1,234 @@
+{
+  "repo": {
+    "name": "monyhar-lite-MultiLang-kernel",
+    "full_name": "AkaraChen/monyhar-lite-MultiLang-kernel",
+    "description": "MonyHar-lite的多语言内核.",
+    "language": "Python",
+    "topics": [],
+    "stargazers_count": 32,
+    "forks_count": 10,
+    "created_at": "2021-06-14T12:42:25Z",
+    "pushed_at": "2023-05-14T07:52:54Z",
+    "archived": false,
+    "fork": true
+  },
+  "days": {
+    "2021-06-14": {
+      "commits": 0,
+      "commitsOthers": 23,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2021-06-15": {
+      "commits": 0,
+      "commitsOthers": 21,
+      "prs": 0,
+      "issues": 2,
+      "releases": 0
+    },
+    "2021-06-16": {
+      "commits": 0,
+      "commitsOthers": 8,
+      "prs": 3,
+      "issues": 1,
+      "releases": 0
+    },
+    "2021-06-17": {
+      "commits": 0,
+      "commitsOthers": 26,
+      "prs": 2,
+      "issues": 0,
+      "releases": 0
+    },
+    "2021-06-18": {
+      "commits": 0,
+      "commitsOthers": 9,
+      "prs": 1,
+      "issues": 1,
+      "releases": 0
+    },
+    "2021-06-19": {
+      "commits": 0,
+      "commitsOthers": 4,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2021-06-20": {
+      "commits": 0,
+      "commitsOthers": 9,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2021-06-21": {
+      "commits": 0,
+      "commitsOthers": 8,
+      "prs": 3,
+      "issues": 0,
+      "releases": 0
+    },
+    "2021-06-22": {
+      "commits": 0,
+      "commitsOthers": 15,
+      "prs": 3,
+      "issues": 0,
+      "releases": 0
+    },
+    "2021-06-23": {
+      "commits": 0,
+      "commitsOthers": 6,
+      "prs": 2,
+      "issues": 0,
+      "releases": 0
+    },
+    "2021-06-24": {
+      "commits": 0,
+      "commitsOthers": 8,
+      "prs": 0,
+      "issues": 0,
+      "releases": 2
+    },
+    "2021-06-27": {
+      "commits": 0,
+      "commitsOthers": 1,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2021-06-28": {
+      "commits": 0,
+      "commitsOthers": 1,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2021-06-29": {
+      "commits": 0,
+      "commitsOthers": 1,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2021-07-04": {
+      "commits": 0,
+      "commitsOthers": 1,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2021-07-05": {
+      "commits": 0,
+      "commitsOthers": 4,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2021-07-12": {
+      "commits": 0,
+      "commitsOthers": 1,
+      "prs": 1,
+      "issues": 1,
+      "releases": 0
+    },
+    "2021-07-13": {
+      "commits": 0,
+      "commitsOthers": 1,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2021-07-16": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 1,
+      "releases": 0
+    },
+    "2021-07-21": {
+      "commits": 0,
+      "commitsOthers": 1,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2021-08-04": {
+      "commits": 0,
+      "commitsOthers": 3,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2021-08-09": {
+      "commits": 0,
+      "commitsOthers": 1,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2021-08-10": {
+      "commits": 0,
+      "commitsOthers": 1,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2021-08-16": {
+      "commits": 0,
+      "commitsOthers": 3,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2021-08-20": {
+      "commits": 0,
+      "commitsOthers": 1,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2021-08-31": {
+      "commits": 0,
+      "commitsOthers": 3,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2021-09-17": {
+      "commits": 0,
+      "commitsOthers": 1,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2021-09-30": {
+      "commits": 0,
+      "commitsOthers": 2,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2022-01-09": {
+      "commits": 0,
+      "commitsOthers": 1,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2022-02-24": {
+      "commits": 0,
+      "commitsOthers": 2,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-05-14": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

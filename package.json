@@ -1,0 +1,14 @@
+{
+  "name": "contributions",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "crawl": "bun run scripts/crawl/cli.ts",
+    "spotlight": "bun run scripts/spotlight/cli.ts",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "repo": {
+    "name": "boxed-js",
+    "full_name": "AkaraChen/boxed-js",
+    "description": "Essential building-blocks for functional & safe TypeScript code",
+    "language": null,
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2024-05-31T02:17:55Z",
+    "pushed_at": "2024-05-10T11:33:55Z",
+    "archived": false,
+    "fork": true
+  },
+  "days": {}
+}

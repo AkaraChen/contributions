@@ -1,0 +1,52 @@
+{
+  "repo": {
+    "name": "create-typedoc",
+    "full_name": "AkaraChen/create-typedoc",
+    "description": "Create typedoc with one command.",
+    "language": "JavaScript",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2024-08-08T15:46:20Z",
+    "pushed_at": "2026-04-08T23:48:29Z",
+    "archived": true,
+    "fork": false
+  },
+  "days": {
+    "2024-08-08": {
+      "commits": 2,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2024-08-14": {
+      "commits": 2,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2024-08-24": {
+      "commits": 2,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2024-09-08": {
+      "commits": 2,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-04-08": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

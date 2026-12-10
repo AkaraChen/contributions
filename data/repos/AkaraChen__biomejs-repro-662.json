@@ -1,0 +1,24 @@
+{
+  "repo": {
+    "name": "biomejs-repro-662",
+    "full_name": "AkaraChen/biomejs-repro-662",
+    "description": null,
+    "language": "TypeScript",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2024-06-25T02:36:09Z",
+    "pushed_at": "2026-04-08T23:29:33Z",
+    "archived": true,
+    "fork": false
+  },
+  "days": {
+    "2026-04-08": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

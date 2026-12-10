@@ -1,0 +1,46 @@
+{
+  "repo": {
+    "name": "agent-terminal",
+    "full_name": "AkaraChen/agent-terminal",
+    "description": "A CLI integration testing framework that captures all terminal interactions via PTY proxy",
+    "language": "Rust",
+    "topics": [
+      "automation",
+      "cli",
+      "integration-testing",
+      "pty",
+      "terminal",
+      "testing",
+      "tui"
+    ],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-03-16T14:58:01Z",
+    "pushed_at": "2026-04-08T23:17:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {
+    "2026-03-16": {
+      "commits": 20,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-03-17": {
+      "commits": 19,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-04-08": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

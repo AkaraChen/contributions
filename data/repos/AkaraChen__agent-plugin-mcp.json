@@ -1,0 +1,24 @@
+{
+  "repo": {
+    "name": "agent-plugin-mcp",
+    "full_name": "AkaraChen/agent-plugin-mcp",
+    "description": "Hermes Agent plugin: list and call MCP servers through the mcporter CLI, with a bundled calling-mcp skill.",
+    "language": null,
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-09-17T05:12:08Z",
+    "pushed_at": "2026-09-17T05:25:57Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {
+    "2026-09-17": {
+      "commits": 5,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "repo": {
+    "name": "choreographicjs",
+    "full_name": "AkaraChen/choreographicjs",
+    "description": "Rust-grade multiparty session types for TypeScript and Effect.",
+    "language": "TypeScript",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-09-02T09:04:12Z",
+    "pushed_at": "2026-09-02T09:04:15Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {}
+}

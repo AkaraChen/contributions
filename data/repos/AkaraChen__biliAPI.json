@@ -1,0 +1,16 @@
+{
+  "repo": {
+    "name": "biliAPI",
+    "full_name": "AkaraChen/biliAPI",
+    "description": "bilibili 接口的 node 包装库",
+    "language": null,
+    "topics": [],
+    "stargazers_count": 1,
+    "forks_count": 0,
+    "created_at": "2025-06-27T10:21:16Z",
+    "pushed_at": "2025-06-20T01:22:40Z",
+    "archived": false,
+    "fork": true
+  },
+  "days": {}
+}

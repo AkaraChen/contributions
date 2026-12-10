@@ -1,0 +1,143 @@
+{
+  "repo": {
+    "name": "ant-design",
+    "full_name": "AkaraChen/ant-design",
+    "description": "An enterprise-class UI design language and React UI library",
+    "language": "TypeScript",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2023-01-08T05:09:13Z",
+    "pushed_at": "2023-01-26T08:51:28Z",
+    "archived": false,
+    "fork": true
+  },
+  "days": {
+    "2023-01-08": {
+      "commits": 1,
+      "commitsOthers": 4,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-01-09": {
+      "commits": 0,
+      "commitsOthers": 11,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-01-10": {
+      "commits": 0,
+      "commitsOthers": 8,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-01-11": {
+      "commits": 0,
+      "commitsOthers": 17,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-01-12": {
+      "commits": 0,
+      "commitsOthers": 9,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-01-13": {
+      "commits": 0,
+      "commitsOthers": 5,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-01-14": {
+      "commits": 0,
+      "commitsOthers": 3,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-01-15": {
+      "commits": 0,
+      "commitsOthers": 6,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-01-16": {
+      "commits": 0,
+      "commitsOthers": 17,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-01-17": {
+      "commits": 0,
+      "commitsOthers": 5,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-01-18": {
+      "commits": 0,
+      "commitsOthers": 10,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-01-19": {
+      "commits": 0,
+      "commitsOthers": 7,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-01-20": {
+      "commits": 0,
+      "commitsOthers": 6,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-01-21": {
+      "commits": 0,
+      "commitsOthers": 9,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-01-22": {
+      "commits": 0,
+      "commitsOthers": 2,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-01-23": {
+      "commits": 0,
+      "commitsOthers": 4,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-01-24": {
+      "commits": 0,
+      "commitsOthers": 4,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-01-25": {
+      "commits": 0,
+      "commitsOthers": 1,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

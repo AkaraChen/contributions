@@ -1,0 +1,38 @@
+{
+  "repo": {
+    "name": "buf",
+    "full_name": "AkaraChen/buf",
+    "description": "Making binary data conversion simple and painless.",
+    "language": "TypeScript",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2025-11-09T03:55:48Z",
+    "pushed_at": "2026-04-15T20:09:27Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {
+    "2025-11-09": {
+      "commits": 23,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2025-11-10": {
+      "commits": 3,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-04-08": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

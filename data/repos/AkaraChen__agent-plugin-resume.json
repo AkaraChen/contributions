@@ -1,0 +1,24 @@
+{
+  "repo": {
+    "name": "agent-plugin-resume",
+    "full_name": "AkaraChen/agent-plugin-resume",
+    "description": "Resume Claude Code, Codex, or Cursor sessions from another agent. Shared reader plus per-tool aliases.",
+    "language": "Python",
+    "topics": [],
+    "stargazers_count": 2,
+    "forks_count": 0,
+    "created_at": "2026-09-21T09:24:50Z",
+    "pushed_at": "2026-09-21T10:30:14Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {
+    "2026-09-21": {
+      "commits": 2,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

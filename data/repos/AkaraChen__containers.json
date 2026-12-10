@@ -1,0 +1,31 @@
+{
+  "repo": {
+    "name": "containers",
+    "full_name": "AkaraChen/containers",
+    "description": null,
+    "language": "TypeScript",
+    "topics": [],
+    "stargazers_count": 1,
+    "forks_count": 0,
+    "created_at": "2023-12-13T03:02:39Z",
+    "pushed_at": "2026-04-08T23:45:46Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {
+    "2023-12-14": {
+      "commits": 2,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-04-08": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

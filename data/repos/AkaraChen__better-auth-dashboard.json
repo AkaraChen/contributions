@@ -1,0 +1,53 @@
+{
+  "repo": {
+    "name": "better-auth-dashboard",
+    "full_name": "AkaraChen/better-auth-dashboard",
+    "description": "A standalone React admin dashboard for better-auth. Self-hosted alternative to better-auth Cloud with organization, user, and API key management.",
+    "language": "TypeScript",
+    "topics": [
+      "admin-panel",
+      "better-auth",
+      "dashboard",
+      "react",
+      "shadcn-ui",
+      "typescript",
+      "vite"
+    ],
+    "stargazers_count": 2,
+    "forks_count": 0,
+    "created_at": "2026-01-10T00:41:47Z",
+    "pushed_at": "2026-04-08T23:26:26Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {
+    "2026-01-10": {
+      "commits": 50,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-01-14": {
+      "commits": 5,
+      "commitsOthers": 0,
+      "prs": 4,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-01-31": {
+      "commits": 3,
+      "commitsOthers": 0,
+      "prs": 3,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-04-08": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

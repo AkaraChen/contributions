@@ -1,0 +1,24 @@
+{
+  "repo": {
+    "name": "dart_style",
+    "full_name": "AkaraChen/dart_style",
+    "description": "An opinionated formatter/linter for Dart code",
+    "language": "Dart",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-02-04T04:12:22Z",
+    "pushed_at": "2026-02-04T04:48:06Z",
+    "archived": false,
+    "fork": true
+  },
+  "days": {
+    "2026-02-04": {
+      "commits": 0,
+      "commitsOthers": 4,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

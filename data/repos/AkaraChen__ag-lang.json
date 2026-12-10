@@ -1,0 +1,47 @@
+{
+  "repo": {
+    "name": "ag-lang",
+    "full_name": "AkaraChen/ag-lang",
+    "description": "A purpose-built programming language for authoring AI agents — prompts, tools, agents, components as first-class constructs",
+    "language": "Rust",
+    "topics": [
+      "agent-sdk",
+      "ai-agents",
+      "compiler",
+      "llm",
+      "programming-language",
+      "prompt-engineering",
+      "rust",
+      "typescript"
+    ],
+    "stargazers_count": 1,
+    "forks_count": 0,
+    "created_at": "2026-02-17T06:49:47Z",
+    "pushed_at": "2026-04-08T23:41:40Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {
+    "2026-02-17": {
+      "commits": 14,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-03-02": {
+      "commits": 3,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-04-08": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

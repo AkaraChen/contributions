@@ -1,0 +1,52 @@
+{
+  "repo": {
+    "name": "control-panel",
+    "full_name": "AkaraChen/control-panel",
+    "description": null,
+    "language": "Go",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2023-01-26T08:56:33Z",
+    "pushed_at": "2023-02-13T02:54:27Z",
+    "archived": false,
+    "fork": true
+  },
+  "days": {
+    "2023-01-26": {
+      "commits": 0,
+      "commitsOthers": 1,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-01-27": {
+      "commits": 0,
+      "commitsOthers": 5,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-02-01": {
+      "commits": 1,
+      "commitsOthers": 5,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-02-02": {
+      "commits": 0,
+      "commitsOthers": 2,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2023-02-05": {
+      "commits": 1,
+      "commitsOthers": 2,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

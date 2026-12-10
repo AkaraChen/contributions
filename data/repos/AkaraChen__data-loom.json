@@ -1,0 +1,59 @@
+{
+  "repo": {
+    "name": "data-loom",
+    "full_name": "AkaraChen/data-loom",
+    "description": "Data Loom is a powerful tool designed to simplify the creation of mock or presentation data using Large Language Models (LLMs). ",
+    "language": "Vue",
+    "topics": [],
+    "stargazers_count": 1,
+    "forks_count": 0,
+    "created_at": "2025-03-27T12:12:07Z",
+    "pushed_at": "2026-04-08T23:45:56Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {
+    "2025-03-27": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2025-03-28": {
+      "commits": 87,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2025-03-29": {
+      "commits": 12,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2025-04-05": {
+      "commits": 4,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2025-06-25": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-04-08": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

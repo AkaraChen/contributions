@@ -1,0 +1,49 @@
+{
+  "repo": {
+    "name": "agents-documentor",
+    "full_name": "AkaraChen/agents-documentor",
+    "description": "Generate and maintain CLAUDE.md / AGENTS.md across polyglot monorepos.",
+    "language": "TypeScript",
+    "topics": [
+      "agent",
+      "ai",
+      "claude",
+      "claude-code",
+      "cli",
+      "codex",
+      "developer-tools",
+      "documentation",
+      "monorepo",
+      "typescript"
+    ],
+    "stargazers_count": 0,
+    "forks_count": 1,
+    "created_at": "2026-02-25T14:12:16Z",
+    "pushed_at": "2026-04-08T23:05:51Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {
+    "2026-02-25": {
+      "commits": 2,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-02-26": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-04-08": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

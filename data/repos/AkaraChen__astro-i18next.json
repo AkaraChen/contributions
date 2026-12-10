@@ -1,0 +1,31 @@
+{
+  "repo": {
+    "name": "astro-i18next",
+    "full_name": "AkaraChen/astro-i18next",
+    "description": "An astro integration of i18next + some utility components to help you translate your astro websites! ",
+    "language": "TypeScript",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 1,
+    "created_at": "2024-07-26T02:04:46Z",
+    "pushed_at": "2024-08-05T07:06:40Z",
+    "archived": false,
+    "fork": true
+  },
+  "days": {
+    "2024-07-26": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2024-08-05": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

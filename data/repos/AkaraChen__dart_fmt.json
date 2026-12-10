@@ -1,0 +1,16 @@
+{
+  "repo": {
+    "name": "dart_fmt",
+    "full_name": "AkaraChen/dart_fmt",
+    "description": "Dart Formatter powered by WASM ported from dart_style",
+    "language": null,
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-02-03T18:48:17Z",
+    "pushed_at": "2026-01-31T12:13:28Z",
+    "archived": false,
+    "fork": true
+  },
+  "days": {}
+}

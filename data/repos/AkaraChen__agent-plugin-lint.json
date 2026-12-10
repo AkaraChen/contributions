@@ -1,0 +1,40 @@
+{
+  "repo": {
+    "name": "agent-plugin-lint",
+    "full_name": "AkaraChen/agent-plugin-lint",
+    "description": "A command-line linter for Agent Plugins, checking for a wide range of problems.",
+    "language": "Rust",
+    "topics": [
+      "agent-plugins",
+      "agent-skills",
+      "ai-agents",
+      "cli",
+      "linter",
+      "mcp",
+      "rust",
+      "static-analysis"
+    ],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-09-21T07:58:17Z",
+    "pushed_at": "2026-09-22T00:38:06Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {
+    "2026-09-21": {
+      "commits": 29,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-09-22": {
+      "commits": 2,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

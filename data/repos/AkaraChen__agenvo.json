@@ -1,0 +1,59 @@
+{
+  "repo": {
+    "name": "agenvo",
+    "full_name": "AkaraChen/agenvo",
+    "description": "A self-hosted MCP relay for native coding runtimes",
+    "language": "TypeScript",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-10-08T13:44:52Z",
+    "pushed_at": "2026-10-14T04:16:24Z",
+    "archived": false,
+    "fork": true
+  },
+  "days": {
+    "2026-10-08": {
+      "commits": 1,
+      "commitsOthers": 6,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-10-09": {
+      "commits": 4,
+      "commitsOthers": 23,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-10-10": {
+      "commits": 0,
+      "commitsOthers": 1,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-10-11": {
+      "commits": 0,
+      "commitsOthers": 4,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-10-13": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-10-14": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "repo": {
+    "name": "browser-terminal",
+    "full_name": "AkaraChen/browser-terminal",
+    "description": "A local browser-based terminal powered by Rust, PTY forwarding, WebSocket, and Xterm.js.",
+    "language": "Rust",
+    "topics": [
+      "axum",
+      "pty",
+      "rust",
+      "terminal-emulator",
+      "tokio",
+      "websocket",
+      "xtermjs"
+    ],
+    "stargazers_count": 24,
+    "forks_count": 2,
+    "created_at": "2026-05-04T18:40:43Z",
+    "pushed_at": "2026-05-05T07:42:38Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {
+    "2026-05-04": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-05-05": {
+      "commits": 7,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-05-06": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 1,
+      "releases": 0
+    }
+  }
+}

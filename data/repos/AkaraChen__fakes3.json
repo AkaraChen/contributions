@@ -1,0 +1,59 @@
+{
+  "repo": {
+    "name": "fakes3",
+    "full_name": "AkaraChen/fakes3",
+    "description": "An in-memory S3 server for tests.",
+    "language": "Rust",
+    "topics": [],
+    "stargazers_count": 3,
+    "forks_count": 0,
+    "created_at": "2026-10-31T03:28:41Z",
+    "pushed_at": "2026-11-23T05:49:52Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {
+    "2026-10-31": {
+      "commits": 118,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-11-01": {
+      "commits": 13,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-11-02": {
+      "commits": 5,
+      "commitsOthers": 0,
+      "prs": 3,
+      "issues": 0,
+      "releases": 1
+    },
+    "2026-11-03": {
+      "commits": 11,
+      "commitsOthers": 0,
+      "prs": 11,
+      "issues": 0,
+      "releases": 3
+    },
+    "2026-11-05": {
+      "commits": 2,
+      "commitsOthers": 0,
+      "prs": 2,
+      "issues": 0,
+      "releases": 1
+    },
+    "2026-11-23": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 7,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

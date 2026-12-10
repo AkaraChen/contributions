@@ -1,0 +1,52 @@
+{
+  "repo": {
+    "name": "eslint-config",
+    "full_name": "AkaraChen/eslint-config",
+    "description": null,
+    "language": "TypeScript",
+    "topics": [],
+    "stargazers_count": 1,
+    "forks_count": 0,
+    "created_at": "2024-08-09T11:51:22Z",
+    "pushed_at": "2026-04-15T19:05:19Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {
+    "2024-09-09": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2024-09-10": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2024-10-12": {
+      "commits": 2,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2025-04-26": {
+      "commits": 6,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-04-08": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

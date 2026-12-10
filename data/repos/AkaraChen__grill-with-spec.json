@@ -1,0 +1,38 @@
+{
+  "repo": {
+    "name": "grill-with-spec",
+    "full_name": "AkaraChen/grill-with-spec",
+    "description": "Cursor Agent Skill: a relentless design interview that writes a single RFC 2119-style SPEC.md",
+    "language": null,
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-09-04T10:04:23Z",
+    "pushed_at": "2026-10-04T14:48:55Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {
+    "2026-09-04": {
+      "commits": 14,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-09-05": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-10-04": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

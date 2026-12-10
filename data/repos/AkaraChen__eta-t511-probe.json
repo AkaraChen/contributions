@@ -1,0 +1,31 @@
+{
+  "repo": {
+    "name": "eta-t511-probe",
+    "full_name": "AkaraChen/eta-t511-probe",
+    "description": "Temporary probe for eta task #511 (release packaging); safe to delete",
+    "language": "TypeScript",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-11-28T18:11:42Z",
+    "pushed_at": "2026-12-01T04:37:09Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {
+    "2026-11-28": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 2
+    },
+    "2026-11-29": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 1,
+      "releases": 3
+    }
+  }
+}

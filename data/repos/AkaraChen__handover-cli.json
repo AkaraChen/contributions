@@ -1,0 +1,38 @@
+{
+  "repo": {
+    "name": "handover-cli",
+    "full_name": "AkaraChen/handover-cli",
+    "description": null,
+    "language": "TypeScript",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2024-05-09T13:00:14Z",
+    "pushed_at": "2026-04-08T23:33:10Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {
+    "2024-05-09": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2024-05-10": {
+      "commits": 2,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-04-08": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

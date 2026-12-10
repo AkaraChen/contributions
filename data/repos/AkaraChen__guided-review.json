@@ -1,0 +1,60 @@
+{
+  "repo": {
+    "name": "guided-review",
+    "full_name": "AkaraChen/guided-review",
+    "description": "Turn any pull request into a readable, evidence-backed review map — one self-contained HTML page per PR",
+    "language": "Rust",
+    "topics": [
+      "ai-agents",
+      "cli",
+      "code-review",
+      "code-review-tools",
+      "developer-tools",
+      "pull-requests",
+      "rust"
+    ],
+    "stargazers_count": 4,
+    "forks_count": 0,
+    "created_at": "2026-07-11T23:27:48Z",
+    "pushed_at": "2026-11-14T13:46:04Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {
+    "2026-07-11": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-07-12": {
+      "commits": 22,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-07-14": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-08-11": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-11-14": {
+      "commits": 2,
+      "commitsOthers": 0,
+      "prs": 2,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

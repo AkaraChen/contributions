@@ -1,0 +1,24 @@
+{
+  "repo": {
+    "name": "ghostty-studio",
+    "full_name": "AkaraChen/ghostty-studio",
+    "description": "A visual Ghostty configurator that respects your config file",
+    "language": null,
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-08-05T00:33:45Z",
+    "pushed_at": "2026-08-06T00:44:39Z",
+    "archived": false,
+    "fork": true
+  },
+  "days": {
+    "2026-08-05": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

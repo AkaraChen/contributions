@@ -1,0 +1,16 @@
+{
+  "repo": {
+    "name": "learn-neovim-lua",
+    "full_name": "AkaraChen/learn-neovim-lua",
+    "description": "Neovim 配置实战：从 0 到 1 打造自己的 IDE",
+    "language": null,
+    "topics": [],
+    "stargazers_count": 1,
+    "forks_count": 0,
+    "created_at": "2023-07-29T14:07:09Z",
+    "pushed_at": "2022-12-06T04:58:09Z",
+    "archived": false,
+    "fork": true
+  },
+  "days": {}
+}

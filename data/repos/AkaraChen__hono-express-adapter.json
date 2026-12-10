@@ -1,0 +1,31 @@
+{
+  "repo": {
+    "name": "hono-express-adapter",
+    "full_name": "AkaraChen/hono-express-adapter",
+    "description": "Just a simple express adapter for hono",
+    "language": "TypeScript",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2024-08-16T12:55:04Z",
+    "pushed_at": "2025-01-15T13:28:32Z",
+    "archived": true,
+    "fork": false
+  },
+  "days": {
+    "2024-08-16": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2025-01-15": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

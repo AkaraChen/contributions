@@ -1,0 +1,31 @@
+{
+  "repo": {
+    "name": "formatter-kotlin",
+    "full_name": "AkaraChen/formatter-kotlin",
+    "description": null,
+    "language": "Rust",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-04-16T23:46:39Z",
+    "pushed_at": "2026-05-09T00:05:10Z",
+    "archived": true,
+    "fork": false
+  },
+  "days": {
+    "2026-04-18": {
+      "commits": 4,
+      "commitsOthers": 2,
+      "prs": 2,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-05-09": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

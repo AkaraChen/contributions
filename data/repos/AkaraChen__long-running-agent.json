@@ -1,0 +1,38 @@
+{
+  "repo": {
+    "name": "long-running-agent",
+    "full_name": "AkaraChen/long-running-agent",
+    "description": "A faithful copy of the Kimi Code write-goal skill, packaged as a Claude Code and Codex plugin (MIT, Moonshot AI).",
+    "language": null,
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-09-12T09:54:24Z",
+    "pushed_at": "2026-09-21T17:15:11Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {
+    "2026-09-12": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-09-13": {
+      "commits": 3,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-09-21": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

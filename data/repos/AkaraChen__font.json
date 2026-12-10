@@ -1,0 +1,80 @@
+{
+  "repo": {
+    "name": "font",
+    "full_name": "AkaraChen/font",
+    "description": "Font build recipes (serif: MonoSlab + Neo ZhiSong Opt via quilt on Sarasa Gothic)",
+    "language": "Python",
+    "topics": [],
+    "stargazers_count": 16,
+    "forks_count": 3,
+    "created_at": "2026-07-27T04:15:02Z",
+    "pushed_at": "2026-11-16T17:20:58Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {
+    "2026-07-27": {
+      "commits": 15,
+      "commitsOthers": 12,
+      "prs": 14,
+      "issues": 0,
+      "releases": 10
+    },
+    "2026-07-28": {
+      "commits": 22,
+      "commitsOthers": 14,
+      "prs": 26,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-07-29": {
+      "commits": 8,
+      "commitsOthers": 0,
+      "prs": 10,
+      "issues": 0,
+      "releases": 1
+    },
+    "2026-07-31": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 2,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-09-02": {
+      "commits": 3,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-09-09": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 2,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-09-10": {
+      "commits": 0,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 1
+    },
+    "2026-10-15": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-11-16": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

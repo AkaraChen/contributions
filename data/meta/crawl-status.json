@@ -1,5 +1,5 @@
 {
-  "lastRunDate": "2026-12-10",
+  "lastRunDate": "2026-12-11",
   "mode": "incremental",
   "totalRepos": 390,
   "backfilledRepos": [
@@ -229,12 +229,14 @@
     "AkaraChen/node-window-manager",
     "AkaraChen/nsh",
     "AkaraChen/nsh-awesome",
+    "AkaraChen/nsh-browsers",
     "AkaraChen/nsh-directories",
     "AkaraChen/nsh-file-dialogs",
     "AkaraChen/nsh-fonts",
     "AkaraChen/nsh-gpu-lexer",
     "AkaraChen/nsh-limn",
     "AkaraChen/nsh-showcases",
+    "AkaraChen/nshvm",
     "AkaraChen/ntex-compio-napi",
     "AkaraChen/nuki",
     "AkaraChen/nuxt-app-with-supabase",

@@ -1,0 +1,24 @@
+{
+  "repo": {
+    "name": "nsh-browsers",
+    "full_name": "AkaraChen/nsh-browsers",
+    "description": "NSH native module: enumerate installed browsers and open a URL in a chosen one",
+    "language": "Rust",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-11T02:16:45Z",
+    "pushed_at": "2026-12-11T10:32:23Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {
+    "2026-12-11": {
+      "commits": 8,
+      "commitsOthers": 1,
+      "prs": 5,
+      "issues": 0,
+      "releases": 1
+    }
+  }
+}

@@ -5,10 +5,10 @@
     "description": "NSH native module: enumerate installed browsers and open a URL in a chosen one",
     "language": "Rust",
     "topics": [],
-    "stargazers_count": 0,
+    "stargazers_count": 1,
     "forks_count": 0,
     "created_at": "2026-12-11T02:16:45Z",
-    "pushed_at": "2026-12-11T10:32:23Z",
+    "pushed_at": "2026-12-12T11:55:48Z",
     "archived": false,
     "fork": false
   },
@@ -17,6 +17,13 @@
       "commits": 8,
       "commitsOthers": 1,
       "prs": 5,
+      "issues": 0,
+      "releases": 1
+    },
+    "2026-12-12": {
+      "commits": 3,
+      "commitsOthers": 0,
+      "prs": 1,
       "issues": 0,
       "releases": 1
     }

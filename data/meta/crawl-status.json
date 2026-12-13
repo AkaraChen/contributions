@@ -1,7 +1,7 @@
 {
-  "lastRunDate": "2026-12-12",
+  "lastRunDate": "2026-12-13",
   "mode": "incremental",
-  "totalRepos": 391,
+  "totalRepos": 392,
   "backfilledRepos": [
     "AkaraChen/1code-free",
     "AkaraChen/2code",
@@ -234,6 +234,7 @@
     "AkaraChen/nsh-file-dialogs",
     "AkaraChen/nsh-fonts",
     "AkaraChen/nsh-gpu-lexer",
+    "AkaraChen/nsh-icon",
     "AkaraChen/nsh-limn",
     "AkaraChen/nsh-showcases",
     "AkaraChen/nshvm",

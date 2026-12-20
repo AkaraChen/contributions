@@ -1,7 +1,7 @@
 {
-  "lastRunDate": "2026-12-19",
+  "lastRunDate": "2026-12-20",
   "mode": "incremental",
-  "totalRepos": 393,
+  "totalRepos": 395,
   "backfilledRepos": [
     "AkaraChen/1code-free",
     "AkaraChen/2code",
@@ -243,6 +243,7 @@
     "AkaraChen/nuxt-app-with-supabase",
     "AkaraChen/nvchad",
     "AkaraChen/nvim-config",
+    "AkaraChen/oar",
     "AkaraChen/octo-forge",
     "AkaraChen/oh-my-claudecode",
     "AkaraChen/oigen",
@@ -332,6 +333,7 @@
     "AkaraChen/storybook",
     "AkaraChen/stwlex",
     "AkaraChen/stylelint-config",
+    "AkaraChen/subconv",
     "AkaraChen/swift-fmt-spike",
     "AkaraChen/swiftquit",
     "AkaraChen/swr-demo",

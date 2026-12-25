@@ -1,5 +1,5 @@
 {
-  "lastRunDate": "2026-12-24",
+  "lastRunDate": "2026-12-25",
   "mode": "incremental",
   "totalRepos": 396,
   "backfilledRepos": [
@@ -34,6 +34,7 @@
     "AkaraChen/agent-plugin-mcp",
     "AkaraChen/agent-plugin-resume",
     "AkaraChen/agent-remote",
+    "AkaraChen/agent-share",
     "AkaraChen/agent-skill-bench",
     "AkaraChen/agent-terminal",
     "AkaraChen/agents-documentor",

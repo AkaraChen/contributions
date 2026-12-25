@@ -5,10 +5,10 @@
     "description": "nsh 原生模块，枚举本机字体家族名（CoreText/DirectWrite/fontconfig/NDK/wasm）",
     "language": "Rust",
     "topics": [],
-    "stargazers_count": 6,
+    "stargazers_count": 7,
     "forks_count": 1,
     "created_at": "2026-12-05T16:42:39Z",
-    "pushed_at": "2026-12-18T08:30:17Z",
+    "pushed_at": "2026-12-24T11:26:04Z",
     "archived": false,
     "fork": false
   },
@@ -49,6 +49,13 @@
       "releases": 0
     },
     "2026-12-18": {
+      "commits": 1,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 1
+    },
+    "2026-12-24": {
       "commits": 1,
       "commitsOthers": 0,
       "prs": 1,

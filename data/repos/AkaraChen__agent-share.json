@@ -1,0 +1,45 @@
+{
+  "repo": {
+    "name": "agent-share",
+    "full_name": "AkaraChen/agent-share",
+    "description": null,
+    "language": "TypeScript",
+    "topics": [],
+    "stargazers_count": 2,
+    "forks_count": 1,
+    "created_at": "2026-12-21T15:52:10Z",
+    "pushed_at": "2026-12-25T10:35:22Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {
+    "2026-12-21": {
+      "commits": 5,
+      "commitsOthers": 0,
+      "prs": 4,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-12-22": {
+      "commits": 4,
+      "commitsOthers": 0,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-12-24": {
+      "commits": 11,
+      "commitsOthers": 0,
+      "prs": 10,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-12-25": {
+      "commits": 13,
+      "commitsOthers": 1,
+      "prs": 8,
+      "issues": 0,
+      "releases": 1
+    }
+  }
+}

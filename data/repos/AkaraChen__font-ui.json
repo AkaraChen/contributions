@@ -1,0 +1,38 @@
+{
+  "repo": {
+    "name": "font-ui",
+    "full_name": "AkaraChen/font-ui",
+    "description": "A UI framework rendered with fonts: HTML-shaped DSL mapped to OpenType features, shipped as a web component",
+    "language": "Python",
+    "topics": [],
+    "stargazers_count": 2,
+    "forks_count": 0,
+    "created_at": "2026-12-25T13:50:29Z",
+    "pushed_at": "2026-12-27T10:01:17Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {
+    "2026-12-25": {
+      "commits": 49,
+      "commitsOthers": 1,
+      "prs": 3,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-12-26": {
+      "commits": 45,
+      "commitsOthers": 0,
+      "prs": 12,
+      "issues": 0,
+      "releases": 0
+    },
+    "2026-12-27": {
+      "commits": 14,
+      "commitsOthers": 0,
+      "prs": 4,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

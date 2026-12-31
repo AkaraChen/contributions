@@ -1,7 +1,7 @@
 {
-  "lastRunDate": "2026-12-30",
+  "lastRunDate": "2026-12-31",
   "mode": "incremental",
-  "totalRepos": 399,
+  "totalRepos": 401,
   "backfilledRepos": [
     "AkaraChen/1code-free",
     "AkaraChen/2code",
@@ -54,6 +54,7 @@
     "AkaraChen/awesome-nashi",
     "AkaraChen/babel-handbook",
     "AkaraChen/beng",
+    "AkaraChen/best-practices",
     "AkaraChen/better-auth-dashboard",
     "AkaraChen/bili",
     "AkaraChen/biliAPI",
@@ -241,6 +242,7 @@
     "AkaraChen/nsh-gpu-lexer",
     "AkaraChen/nsh-icon",
     "AkaraChen/nsh-limn",
+    "AkaraChen/nsh-mdns",
     "AkaraChen/nsh-showcases",
     "AkaraChen/nshvm",
     "AkaraChen/ntex-compio-napi",

@@ -1,0 +1,24 @@
+{
+  "repo": {
+    "name": "dsh-akr-tweaks",
+    "full_name": "AkaraChen/dsh-akr-tweaks",
+    "description": "Personal tweaks plugin for DeepSeek Harness.",
+    "language": "JavaScript",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-31T16:47:17Z",
+    "pushed_at": "2026-12-31T16:59:59Z",
+    "archived": false,
+    "fork": false
+  },
+  "days": {
+    "2026-12-31": {
+      "commits": 2,
+      "commitsOthers": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0
+    }
+  }
+}

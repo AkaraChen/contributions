@@ -1,7 +1,7 @@
 {
-  "lastRunDate": "2026-12-31",
+  "lastRunDate": "2027-01-01",
   "mode": "incremental",
-  "totalRepos": 401,
+  "totalRepos": 402,
   "backfilledRepos": [
     "AkaraChen/1code-free",
     "AkaraChen/2code",
@@ -109,6 +109,7 @@
     "AkaraChen/dox",
     "AkaraChen/dprint-config",
     "AkaraChen/draggable-polyfill",
+    "AkaraChen/dsh-akr-tweaks",
     "AkaraChen/dumi",
     "AkaraChen/elective-system",
     "AkaraChen/electrobun",

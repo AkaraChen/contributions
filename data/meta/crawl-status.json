@@ -1,7 +1,7 @@
 {
-  "lastRunDate": "2027-01-01",
+  "lastRunDate": "2027-01-02",
   "mode": "incremental",
-  "totalRepos": 402,
+  "totalRepos": 405,
   "backfilledRepos": [
     "AkaraChen/1code-free",
     "AkaraChen/2code",
@@ -103,6 +103,7 @@
     "AkaraChen/dart_style",
     "AkaraChen/dashi-ppt-skill",
     "AkaraChen/data-loom",
+    "AkaraChen/deepseek-harness",
     "AkaraChen/dg-llm-txt",
     "AkaraChen/docs",
     "AkaraChen/dotfiles",
@@ -122,6 +123,7 @@
     "AkaraChen/eslint-config-legacy",
     "AkaraChen/eslint-stylistic",
     "AkaraChen/eta-t511-probe",
+    "AkaraChen/etavatar",
     "AkaraChen/fakellm",
     "AkaraChen/fakes3",
     "AkaraChen/fama",
@@ -244,6 +246,7 @@
     "AkaraChen/nsh-icon",
     "AkaraChen/nsh-limn",
     "AkaraChen/nsh-mdns",
+    "AkaraChen/nsh-platform-harmonyos",
     "AkaraChen/nsh-showcases",
     "AkaraChen/nshvm",
     "AkaraChen/ntex-compio-napi",
